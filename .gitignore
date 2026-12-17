@@ -1,0 +1,5 @@
+# Your trades, notes and chart screenshots stay on your computer.
+data/
+data-demo/
+__pycache__/
+*.pyc
